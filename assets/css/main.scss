@@ -108,7 +108,9 @@ html {
    screens. */
 @media screen and (max-width: 57.75em) {
   #main {
-    margin-top: 0.25rem;
+    /* Leave a small safety gap below the fixed masthead so mobile browser
+       text scaling cannot overlap the author portrait. */
+    margin-top: 1rem;
   }
 
   .sidebar {
