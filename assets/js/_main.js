@@ -145,12 +145,20 @@ function redrawPlotly() {
 $(document).ready(function () {
   // If the user hasn't chosen a theme, follow the OS preference
   setTheme();
-  window.matchMedia('(prefers-color-scheme: dark)')
-        .addEventListener("change", (e) => {
-          if (!window.getStoredColorTheme || !window.getStoredColorTheme()) {
-            setTheme(e.matches ? "dark" : "light");
-          }
-        });
+  const colorSchemeMedia = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+  const updateSystemTheme = function (event) {
+    if (!window.getStoredColorTheme || !window.getStoredColorTheme()) {
+      setTheme(event.matches ? "dark" : "light");
+    }
+  };
+
+  if (colorSchemeMedia) {
+    if (colorSchemeMedia.addEventListener) {
+      colorSchemeMedia.addEventListener("change", updateSystemTheme);
+    } else if (colorSchemeMedia.addListener) {
+      colorSchemeMedia.addListener(updateSystemTheme);
+    }
+  }
 
   // Enable the sticky footer
   var bumpIt = function () {

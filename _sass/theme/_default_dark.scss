@@ -34,9 +34,9 @@ $navicon-height             : 4px;
 $sidebar-link-max-width     : 250px;
 $sidebar-screen-min-width   : 1024px;
 
-/* Dark theme for the site */
-html[data-theme="dark"],
-html:has(#theme-toggle-checkbox:checked) {
+/* Dark theme for the site. The data attribute is set by JavaScript so this
+   remains compatible with browsers that do not support the :has() selector. */
+html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
     --global-footer-bg-color            : #{$background};
