@@ -81,10 +81,36 @@ if (screen.orientation && screen.orientation.addEventListener) {
   });
 }
 
-$btn.on('click', function () {
+var lastTouchToggle = 0;
+
+function toggleHiddenNavigation() {
   $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
-  $(this).attr('aria-expanded', $(this).hasClass('close') ? 'true' : 'false');
+  $btn.toggleClass('close');
+  $btn.attr('aria-expanded', $btn.hasClass('close') ? 'true' : 'false');
+}
+
+if (window.PointerEvent) {
+  $btn.on('pointerup', function (event) {
+    if (event.originalEvent && event.originalEvent.pointerType !== 'mouse') {
+      event.preventDefault();
+      lastTouchToggle = Date.now();
+      toggleHiddenNavigation();
+    }
+  });
+} else {
+  $btn.on('touchend', function (event) {
+    event.preventDefault();
+    lastTouchToggle = Date.now();
+    toggleHiddenNavigation();
+  });
+}
+
+$btn.on('click', function (event) {
+  event.preventDefault();
+  if (Date.now() - lastTouchToggle < 700) {
+    return;
+  }
+  toggleHiddenNavigation();
 });
 
 updateNav();
