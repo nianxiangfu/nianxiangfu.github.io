@@ -229,25 +229,26 @@
     #theme-toggle {
       position: relative;
 
-      .theme-toggle__input {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        opacity: 0;
-      }
-
-      label {
-        width: 25px;
+      .theme-toggle__button {
+        width: 44px;
+        min-width: 44px;
+        min-height: 44px;
         display: flex;
         margin: 0;
-        padding: 0.5rem 0;
+        padding: 0;
+        border: 0;
+        border-radius: 0;
         align-items: center;
         justify-content: center;
+        background: transparent;
         color: var(--global-masthead-link-color);
+        font: inherit;
         cursor: pointer;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
       }
 
-      .theme-toggle__input:focus-visible + label {
+      .theme-toggle__button:focus-visible {
         outline: 2px solid var(--global-link-color);
         outline-offset: 3px;
       }
