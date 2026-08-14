@@ -13,7 +13,6 @@
 
     "themes",
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
-    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
     "include/mixins",
     "vendor/susy/susy",
@@ -53,8 +52,7 @@ body {
 }
 
 /* Inline SVG icons avoid deployment-dependent icon-font loading. */
-.sidebar-icon,
-.theme-icon {
+.sidebar-icon {
   display: inline-block;
   width: 1.1em;
   height: 1.1em;
@@ -66,23 +64,6 @@ body {
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1.8;
-}
-
-.theme-icon {
-  margin-right: 0;
-  vertical-align: middle;
-}
-
-.theme-icon--moon {
-  display: none;
-}
-
-html[data-theme="dark"] .theme-icon--sun {
-  display: none;
-}
-
-html[data-theme="dark"] .theme-icon--moon {
-  display: inline-block;
 }
 
 html {
