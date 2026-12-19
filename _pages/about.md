@@ -66,7 +66,7 @@ My research focuses on learned image compression, learned video compression, vid
 
 ## Competitions {#competitions}
 
-1. **1st Place**, Practical End-to-End Video Compression (PEVC) Challenge, IEEE MMSP 2026, 2026.
+1. **1st Place**, Practical End-to-End Video Compression (PEVC) Challenge, IEEE MMSP, 2026.
 2. **1st Place**, CPU Track, 7th Challenge on Learned Image Compression (CLIC 2025), 2025.
 3. **1st Place**, "AI + Image Coding" Track, 5th National Artificial Intelligence Competition (NAIC 2025), 2025.
 4. **National Second Prize**, "Huawei Cup" China Postgraduate Mathematical Contest in Modeling, 2025.
