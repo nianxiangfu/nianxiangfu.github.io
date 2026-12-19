@@ -2,6 +2,7 @@
 title: "Dynamic Kernel-Based Adaptive Spatial Aggregation for Learned Image Compression"
 collection: publications
 category: manuscripts
+display_order: 3
 permalink: /publication/2025-jvcir-dynamic-kernel-adaptive-spatial-aggregation
 date: 2025-01-01
 venue: "Journal of Visual Communication and Image Representation (JVCIR)"

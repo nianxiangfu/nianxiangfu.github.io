@@ -28,7 +28,7 @@ My research focuses on learned image compression, learned video compression, vid
 
 ### Journal Articles
 
-{% assign journal_articles = site.publications | where: "category", "manuscripts" | sort: "date" | reverse %}
+{% assign journal_articles = site.publications | where: "category", "manuscripts" | sort: "display_order" %}
 {% for post in journal_articles %}
   {% include archive-single.html %}
 {% endfor %}
@@ -66,13 +66,14 @@ My research focuses on learned image compression, learned video compression, vid
 
 ## Competitions {#competitions}
 
-1. **1st Place**, CPU Track, 7th Challenge on Learned Image Compression (CLIC 2025), 2025.
-2. **1st Place**, "AI + Image Coding" Track, 5th National Artificial Intelligence Competition (NAIC 2025), 2025.
-3. **National Second Prize**, "Huawei Cup" China Postgraduate Mathematical Contest in Modeling, 2025.
-4. **3rd Place**, 6th Challenge on Learned Image Compression (CLIC 2024), 2024.
-5. **2nd Place**, 3rd Practical End-to-End Image Compression Challenge, 2024.
-6. **National Second Prize**, "Huawei Cup" China Postgraduate Mathematical Contest in Modeling, 2024.
-7. **National Second Prize**, China Undergraduate Mathematical Contest in Modeling (CUMCM), 2022.
+1. **1st Place**, Practical End-to-End Video Compression (PEVC) Challenge, IEEE MMSP 2026, 2026.
+2. **1st Place**, CPU Track, 7th Challenge on Learned Image Compression (CLIC 2025), 2025.
+3. **1st Place**, "AI + Image Coding" Track, 5th National Artificial Intelligence Competition (NAIC 2025), 2025.
+4. **National Second Prize**, "Huawei Cup" China Postgraduate Mathematical Contest in Modeling, 2025.
+5. **3rd Place**, 6th Challenge on Learned Image Compression (CLIC 2024), 2024.
+6. **2nd Place**, 3rd Practical End-to-End Image Compression Challenge, 2024.
+7. **National Second Prize**, "Huawei Cup" China Postgraduate Mathematical Contest in Modeling, 2024.
+8. **National Second Prize**, China Undergraduate Mathematical Contest in Modeling (CUMCM), 2022.
 
 ## Honors {#honors}
 

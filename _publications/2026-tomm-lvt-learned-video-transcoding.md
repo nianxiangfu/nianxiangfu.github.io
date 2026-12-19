@@ -2,6 +2,7 @@
 title: "LVT: A Learned Video Transcoding Framework"
 collection: publications
 category: manuscripts
+display_order: 1
 permalink: /publication/2026-tomm-lvt-learned-video-transcoding
 date: 2026-07-15
 venue: "ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)"
